@@ -5,9 +5,9 @@
 <h3> 1- Icon </h3>
 Eles são utilizados para fins de design e funcionalidade, adicionando elementos visuais e indicadores de ação, esse widget será essencial para dar vida e cor para a interface do aplicativo, fazendo com que o usuário, crie gosto do app.
 
-<h4>Parâmetros:</h4>
+Parâmetros:
 
-* size: Define o tamanho do ícone
+* size: Define o tamanho do ícone.
 
 ***
 
@@ -15,15 +15,15 @@ Eles são utilizados para fins de design e funcionalidade, adicionando elementos
 <h3>2 - Image </h3>
 Esse será utilizado para exibir imagens na interface do usuário, tambem é essencial para interface do app, deixando o mais atraente para o usuário.
 
-<h4>Parâmetros:</h4>
+Parâmetros:
 
-* width: Define a largura da imagem
+* width: Define a largura da imagem.
 
-* height: Define a altura da imagem
+* height: Define a altura da imagem.
 
-* alignment: Define o alinhamento da imagem dentro do seu contêiner
+* alignment: Define o alinhamento da imagem dentro do seu contêiner.
 
-* fit: Define como a imagem deve se ajustar ao seu contêiner
+* fit: Define como a imagem deve se ajustar ao seu contêiner.
 
 
 ***
@@ -31,7 +31,7 @@ Esse será utilizado para exibir imagens na interface do usuário, tambem é ess
 <h3>3 - Text </h3>
 Esse é usado para exibir texto na tela, ele possui uma variedade de parâmetros que permitem personalizar a aparência e o comportamento do texto.
 
-<h4>Parâmetros:</h4>
+Parâmetros:
 
 * data: O texto a ser exibido é um parâmetro obrigatório.
 
@@ -45,4 +45,20 @@ Esse é usado para exibir texto na tela, ele possui uma variedade de parâmetros
 <h3>4 - Container </h3>
 Esse é usado para criar uma área retangular na tela onde você pode adicionar outros widgets.
 
+Parâmetros:
 
+* color: Define a cor de fundo do container.
+
+* width: Define a largura do Container. 
+
+* height: Define a altura do Container.
+
+* alignment: Define o alinhamento do filho dentro do Container. 
+
+* margin: Define a margem externa do Container.
+
+
+***
+
+<h3>5 - IconButton</h3>
+Esse é usado para criar um icone que funciona como botão que exibe um ícone como seu conteúdo principal.
