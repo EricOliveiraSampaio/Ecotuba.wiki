@@ -15,10 +15,11 @@ Ecotuba é muito mais que um aplicativo. É uma ferramenta essencial na conserva
 # Referencias:
 https://roteirobonitoms.com.br/visao-geral-de-bonito/dados-do-ecoturismo-no-brasil/
 
-# Video do projeto:
+# Video do projeto APP:
 
-https://youtube.com/shorts/gT-NTqshxHI?si=-NyBlF-cfjPgMscX
+https://www.youtube.com/watch?v=EoNVeGqru6E
 
 (Colocamos um link do youtube pois conseguimos subir o video direto)
+
 
 
